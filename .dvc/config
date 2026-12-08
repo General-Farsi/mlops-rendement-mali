@@ -1,5 +1,7 @@
 [core]
-    remote = stockage
+    remote = local
     autostage = true
 ['remote "stockage"']
     url = /tmp/dvc-stockage
+['remote "local"']
+    url = C:\dvc-remote
